@@ -16,6 +16,8 @@ Ward-Beck Systems M922, 1994|27. Wiki page: [M922 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1995 - M922 - DOC - 14-152-02-003 - COMPONENT LAYOUT.wp](MANUALS/1995%20-%20M922%20-%20DOC%20-%2014-152-02-003%20-%20COMPONENT%20LAYOUT.wp) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
