@@ -23,12 +23,12 @@ Worldwide Shipping!
 
 Original vintage Ward Beck m922 "Canadian neve" console EQs, excellent condition, ready to rack up.  Would make a great pair for mix, tracking or mastering.
 
-![M922 - Equalizer Module - 3459671 - 01.jpg](<M922 - Equalizer Module - 3459671 - 01.jpg>)
-![M922 - Equalizer Module - 3459671 - 02.jpg](<M922 - Equalizer Module - 3459671 - 02.jpg>)
-![M922 - Equalizer Module - 3459671 - 03.jpg](<M922 - Equalizer Module - 3459671 - 03.jpg>)
-![M922 - Equalizer Module - 3459671 - 04.jpg](<M922 - Equalizer Module - 3459671 - 04.jpg>)
-![M922 - Equalizer Module - 3459671 - 05.jpg](<M922 - Equalizer Module - 3459671 - 05.jpg>)
-![M922 - Equalizer Module - 3459671 - 06.jpg](<M922 - Equalizer Module - 3459671 - 06.jpg>)
-![M922 - Equalizer Module - 3459671 - 07.jpg](<M922 - Equalizer Module - 3459671 - 07.jpg>)
-![M922 - Equalizer Module - 3459671 - 08.jpg](<M922 - Equalizer Module - 3459671 - 08.jpg>)
-![M922 - Equalizer Module - 3459671 - 09.jpg](<M922 - Equalizer Module - 3459671 - 09.jpg>)
+![M922 - Equalizer Module - 3459671 - 01.jpg](<3459671 - 01.jpg>)
+![M922 - Equalizer Module - 3459671 - 02.jpg](<3459671 - 02.jpg>)
+![M922 - Equalizer Module - 3459671 - 03.jpg](<3459671 - 03.jpg>)
+![M922 - Equalizer Module - 3459671 - 04.jpg](<3459671 - 04.jpg>)
+![M922 - Equalizer Module - 3459671 - 05.jpg](<3459671 - 05.jpg>)
+![M922 - Equalizer Module - 3459671 - 06.jpg](<3459671 - 06.jpg>)
+![M922 - Equalizer Module - 3459671 - 07.jpg](<3459671 - 07.jpg>)
+![M922 - Equalizer Module - 3459671 - 08.jpg](<3459671 - 08.jpg>)
+![M922 - Equalizer Module - 3459671 - 09.jpg](<3459671 - 09.jpg>)
